@@ -9,7 +9,7 @@
     },
     {
         "q": "Do repos close at the end of a month?",
-        "a": "No. They stay open for the whole season. A PR counts for the month in which it was opened."
+        "a": "Yes, each sprint phase has its own repositories. November repos closed for new leaderboard PRs on Nov 30, and December uses dedicated repositories (Resolve, vcd-reviewer, krampus) through Dec 31. A PR counts for the month in which it was opened."
     },
     {
         "q": "Can I use AI tools?",

@@ -57,6 +57,41 @@
   "december": {
     "theme": "Christmas Eve",
     "unlock": "2026-12-01",
-    "repos": []
+    "repos": [
+      {
+        "name": "Resolve",
+        "field": "Fullstack / React",
+        "stack": [
+          "TypeScript",
+          "React",
+          "Vite",
+          "Dexie"
+        ],
+        "desc": "A local-first New Year resolution and daily habit tracker powered by IndexedDB and TypeScript.",
+        "url": "https://github.com/tkmfoss/Resolve"
+      },
+      {
+        "name": "vcd-reviewer",
+        "field": "CLI / Hardware Tooling",
+        "stack": [
+          "Python",
+          "argparse",
+          "pytest"
+        ],
+        "desc": "A fast command-line reviewer for Verilog/SystemVerilog VCD waveform dumps: inspects clocks, toggles, widths, and anomalies.",
+        "url": "https://github.com/tkmfoss/vcd-reviewer"
+      },
+      {
+        "name": "krampus",
+        "field": "Game Dev",
+        "stack": [
+          "JavaScript",
+          "Phaser 3",
+          "HTML/CSS"
+        ],
+        "desc": "A top-down Christmas pixel RPG with turn-based combat set in a snowy taiga village. Squash bugs, polish gameplay, and build new features.",
+        "url": "https://github.com/tkmfoss/krampus"
+      }
+    ]
   }
 }
