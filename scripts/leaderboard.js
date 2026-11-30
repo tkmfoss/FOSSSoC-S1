@@ -4,6 +4,7 @@ const ORG = 'tkmfoss', LABEL = 'soc-s1', TEMPLATE = 'portfolio-template';
 const START = '2026-10-24', PORTFOLIO_DEADLINE = '2026-10-31';
 const NOV_REPOS = new Set(['brokenkey', 'cyber-security-simulator', 'pingpanda']);
 const NOV_DEADLINE = '2026-11-30';
+const SEASON_END = '2026-12-31';
 const LEVEL = { 'level:easy': 10, 'level:medium': 25, 'level:hard': 50 };
 const SKIP = ['invalid', 'spam'];
 const BONUS = 5, QUALITY = 5, REPO_CAP = 5, MIN_COMMITS = 3;
@@ -146,10 +147,13 @@ async function portfolio(login, tpl, showPR, rubric, ov) {
     const hall = await loadHall();
 
     // ---- Project months
-    const isExpiredNovPR = (pr) => NOV_REPOS.has(low(pr.repository?.name)) && ist(pr.createdAt) > NOV_DEADLINE;
+    const isOutOfSeason = (pr) => {
+        const opened = ist(pr.createdAt);
+        return opened > SEASON_END || (NOV_REPOS.has(low(pr.repository?.name)) && opened > NOV_DEADLINE);
+    };
     const base = `org:${ORG} is:pr label:${LABEL} created:>=${START}`;
-    const merged = (await prSearch(`${base} is:closed`)).filter((p) => p.author && p.mergedAt && !isExpiredNovPR(p));
-    const open = (await prSearch(`${base} is:open`)).filter((p) => p.author && !isExpiredNovPR(p));
+    const merged = (await prSearch(`${base} is:closed`)).filter((p) => p.author && p.mergedAt && !isOutOfSeason(p));
+    const open = (await prSearch(`${base} is:open`)).filter((p) => p.author && !isOutOfSeason(p));
     merged.sort((a, b) => new Date(a.mergedAt) - new Date(b.mergedAt));
     const count = {}, rows = [];
     for (const pr of merged) {

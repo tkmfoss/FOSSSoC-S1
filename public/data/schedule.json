@@ -24,7 +24,7 @@
             "title": "Christmas Eve month",
             "theme": "Christmas Eve",
             "start": "2026-12-01",
-            "end": "2026-12-24",
+            "end": "2026-12-31",
             "bonusWindow": [
                 "2026-12-01",
                 "2026-12-07"
@@ -78,22 +78,22 @@
             "proposed": false
         },
         {
-            "date": "2026-12-20",
+            "date": "2026-12-31",
             "title": "Last day to open new PRs",
             "detail": "Reviews continue afterwards",
-            "proposed": true
+            "proposed": false
         },
         {
-            "date": "2026-12-24",
+            "date": "2027-01-02",
             "title": "Final merge deadline",
-            "detail": "",
-            "proposed": true
+            "detail": "Final reviews & merges for December PRs",
+            "proposed": false
         },
         {
-            "date": "2026-12-27",
-            "title": "Results and demo day",
+            "date": "2027-01-03",
+            "title": "Results announcement & demo day",
             "detail": "December and overall winners",
-            "proposed": true
+            "proposed": false
         }
     ]
 }

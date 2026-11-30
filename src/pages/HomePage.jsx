@@ -39,16 +39,16 @@ export default function HomePage() {
     {
       code: '03/CHRISTMAS_EVE',
       title: 'Christmas Eve Month',
-      dates: '1 to 24 Dec 2026',
-      desc: 'Second contribution sprint. +5 first-week bonus in 1-7 Dec. Quality bonus (+5) on maintainer label. Max 5 scored PRs per repository. Last PRs open 20 Dec (proposed).',
+      dates: '1 to 31 Dec 2026',
+      desc: 'Second contribution sprint. +5 first-week bonus in 1-7 Dec. Quality bonus (+5) on maintainer label. Max 5 scored PRs per repository. Last PRs open 31 Dec.',
       link: '/rules',
       action: 'points breakdown'
     },
     {
       code: '04/DEMO_DAY',
       title: 'Results and Demo Day',
-      dates: '27 Dec 2026 (proposed)',
-      desc: 'Final merge deadline 24 Dec (proposed). Closing ceremony and winners presentation at TKMCE. Threshold qualifiers receive seasonal awards.',
+      dates: '3 Jan 2027',
+      desc: 'Final merge deadline 2 Jan 2027. Closing ceremony and December/overall winners announcement on 3 Jan 2027 at TKMCE. Threshold qualifiers receive seasonal awards.',
       link: '/leaderboard',
       action: 'live standings'
     }
@@ -270,7 +270,7 @@ export default function HomePage() {
                 Solve Real Repository Issues
               </h3>
               <p style={{ fontSize: '0.88rem', color: 'var(--color-text-muted)', lineHeight: 1.6, margin: 0 }}>
-                1 Nov to 24 Dec 2026. Browse community projects curated by FOSS TKMCE. Issues are tiered by difficulty: Easy (10 pts), Medium (25 pts), and Hard (50 pts).
+                1 Nov to 31 Dec 2026. Browse community projects curated by FOSS TKMCE. Issues are tiered by difficulty: Easy (10 pts), Medium (25 pts), and Hard (50 pts).
               </p>
             </div>
 
@@ -312,7 +312,7 @@ export default function HomePage() {
                 Demo Day & Recognition
               </h3>
               <p style={{ fontSize: '0.88rem', color: 'var(--color-text-muted)', lineHeight: 1.6, margin: 0 }}>
-                Final merge deadline 24 Dec 2026. Grand Finale and closing presentation ceremony on 27 Dec 2026 at TKMCE. Top contributors receive seasonal awards and recognition.
+                Last PRs open 31 Dec 2026. December project results announcement and closing presentation ceremony on 3 Jan 2027 at TKMCE. Top contributors receive seasonal awards and recognition.
               </p>
             </div>
           </div>

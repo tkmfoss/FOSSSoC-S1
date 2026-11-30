@@ -16,9 +16,9 @@ function getTodayPosition(now = new Date()) {
     { date: '2026-12-01', x: 770, y: 70 }, // christmas-eve start
     { date: '2026-12-04', x: 840, y: 140 }, // entering branch line
     { date: '2026-12-07', x: 860, y: 140 }, // 1st week bonus end
-    { date: '2026-12-20', x: 920, y: 140 }, // last PRs
-    { date: '2026-12-24', x: 1000, y: 70 }, // merge finale
-    { date: '2026-12-27', x: 1055, y: 70 } // demo day
+    { date: '2026-12-31', x: 920, y: 140 }, // last PRs
+    { date: '2027-01-02', x: 1000, y: 70 }, // merge finale
+    { date: '2027-01-03', x: 1055, y: 70 } // demo day / results
   ];
 
   const nowMs = now.getTime();
@@ -123,7 +123,7 @@ export default function GitBranchCalendar() {
             strokeWidth="2.5"
           />
 
-          {/* Branch 3: Christmas Eve Month (Dec 1 -> Dec 24) */}
+          {/* Branch 3: Christmas Eve Month (Dec 1 -> Dec 31) */}
           <path
             d="M 770 70 C 795 140, 815 140, 840 140 L 930 140 C 955 140, 975 70, 1000 70"
             stroke="var(--theme-primary)"
@@ -239,10 +239,10 @@ export default function GitBranchCalendar() {
 
           <circle cx="920" cy="140" r="4.5" fill="var(--theme-primary)" />
           <text x="920" y="162" fill="var(--theme-primary)" fontSize="10" fontFamily="var(--font-mono)" textAnchor="middle" fontWeight="600">
-            20 Dec
+            31 Dec
           </text>
           <text x="920" y="176" fill="var(--color-text-muted)" fontSize="8.5" fontFamily="var(--font-mono)" textAnchor="middle">
-            last PRs (prop)
+            last PRs
           </text>
 
           <text x="885" y="198" fill="var(--theme-primary)" fontSize="9.5" fontFamily="var(--font-mono)" textAnchor="middle" fontWeight="700">
@@ -252,19 +252,19 @@ export default function GitBranchCalendar() {
           {/* 6. Merge: Christmas Eve Finale */}
           <circle cx="1000" cy="70" r="5.5" fill="#ffffff" />
           <text x="1000" y="50" fill="var(--color-white)" fontSize="11" fontFamily="var(--font-mono)" textAnchor="middle" fontWeight="700">
-            24 Dec
+            2 Jan
           </text>
           <text x="1000" y="34" fill="var(--color-text-muted)" fontSize="9" fontFamily="var(--font-mono)" textAnchor="middle">
-            merge: finale (prop)
+            merge: finale
           </text>
 
           {/* 7. Results & Demo Day */}
           <circle cx="1055" cy="70" r="6.5" fill="var(--theme-primary)" />
           <text x="1055" y="94" fill="var(--theme-primary)" fontSize="10.5" fontFamily="var(--font-mono)" textAnchor="middle" fontWeight="800">
-            27 Dec
+            3 Jan
           </text>
           <text x="1055" y="108" fill="var(--theme-primary)" fontSize="8.5" fontFamily="var(--font-mono)" textAnchor="middle">
-            demo day (prop)
+            results &amp; demo
           </text>
         </svg>
       </div>
