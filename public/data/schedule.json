@@ -65,9 +65,9 @@
             "proposed": false
         },
         {
-            "date": "2026-12-03",
-            "title": "November winners announced",
-            "detail": "",
+            "date": "2026-11-30",
+            "title": "November Build Month closing date",
+            "detail": "Last day to open PRs on November repos (11:59 PM IST); reviews & merges continue until Dec 2",
             "proposed": false
         },
         {
@@ -78,8 +78,14 @@
             "proposed": false
         },
         {
+            "date": "2026-12-03",
+            "title": "November winners announced",
+            "detail": "",
+            "proposed": false
+        },
+        {
             "date": "2026-12-31",
-            "title": "Last day to open new PRs",
+            "title": "Last day to open new PRs (December)",
             "detail": "Reviews continue afterwards",
             "proposed": false
         },
