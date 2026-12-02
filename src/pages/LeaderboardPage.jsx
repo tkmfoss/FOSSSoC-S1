@@ -38,11 +38,13 @@ export default function LeaderboardPage() {
   const rows = users.map((u) => {
     let tabPoints = 0;
     let tabPrs = 0;
+    let tabPending = 0;
     let tabEligible = false;
 
     if (activeTab === 'overall') {
       tabPoints = u.total || 0;
       tabPrs = (u.portfolio?.showcase > 0 ? 1 : 0) + (u.projects?.merged || 0);
+      tabPending = u.projects?.pending || 0;
       tabEligible = u.overall?.eligible || false;
     } else if (activeTab === 'october') {
       tabPoints = u.portfolio?.total || 0;
@@ -52,11 +54,13 @@ export default function LeaderboardPage() {
       const nov = u.months ? u.months['2026-11'] : null;
       tabPoints = nov?.points || 0;
       tabPrs = nov?.prs || 0;
+      tabPending = u.projects?.pendingByMonth?.['2026-11'] || 0;
       tabEligible = nov?.eligible || false;
     } else if (activeTab === 'december') {
       const dec = u.months ? u.months['2026-12'] : null;
       tabPoints = dec?.points || 0;
       tabPrs = dec?.prs || 0;
+      tabPending = u.projects?.pendingByMonth?.['2026-12'] || 0;
       tabEligible = dec?.eligible || false;
     }
 
@@ -64,6 +68,7 @@ export default function LeaderboardPage() {
       ...u,
       tabPoints,
       tabPrs,
+      tabPending,
       tabEligible
     };
   });
@@ -356,7 +361,7 @@ export default function LeaderboardPage() {
                 {filteredRows.map((row, index) => {
                   const rank = index + 1;
                   const tierInfo = TIER_CONFIG[row.tier] || TIER_CONFIG.none;
-                  const pendingPrs = row.projects?.pending || 0;
+                  const pendingPrs = row.tabPending || 0;
 
                   return (
                     <tr

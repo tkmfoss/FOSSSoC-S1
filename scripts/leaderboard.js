@@ -188,7 +188,12 @@ async function portfolio(login, tpl, showPR, rubric, ov) {
             opened: r.opened, merged: r.merged, month: r.month
         });
     }
-    for (const pr of open) U(pr.author.login).projects.pending += 1;
+    for (const pr of open) {
+        const u = U(pr.author.login).projects;
+        u.pending += 1;
+        const m = ist(pr.createdAt).slice(0, 7);
+        (u.pendingByMonth ??= {})[m] = (u.pendingByMonth[m] || 0) + 1;
+    }
 
     // ---- Eligibility and tiers
     const list = Object.values(users).map((u) => {
