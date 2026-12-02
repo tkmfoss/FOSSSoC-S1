@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T15:09:54Z",
-  "lastChecked": "2026-11-30T20:45:38.494Z",
+  "updated": "2026-12-01T09:14:44Z",
+  "lastChecked": "2026-12-02T05:20:42.629Z",
   "thresholds": {
     "october": {
       "total": 35,
@@ -35,8 +35,8 @@
         "eligible": true
       },
       "projects": {
-        "total": 545,
-        "merged": 13,
+        "total": 570,
+        "merged": 14,
         "pending": 0,
         "prs": [
           {
@@ -233,14 +233,29 @@
             "opened": "2026-11-28",
             "merged": "2026-11-30",
             "month": "2026-11"
+          },
+          {
+            "repo": "pingpanda",
+            "number": 55,
+            "title": "perf(checkpoint): add incremental checkpoint journal with crash-safe recovery",
+            "url": "https://github.com/tkmfoss/pingpanda/pull/55",
+            "level": "medium",
+            "base": 25,
+            "firstWeek": 0,
+            "quality": 0,
+            "capped": false,
+            "points": 25,
+            "opened": "2026-11-30",
+            "merged": "2026-12-01",
+            "month": "2026-11"
           }
         ]
       },
       "months": {
         "2026-11": {
-          "points": 545,
-          "prs": 13,
-          "mediumPlus": 12,
+          "points": 570,
+          "prs": 14,
+          "mediumPlus": 13,
           "eligible": true
         },
         "2026-10": {
@@ -251,12 +266,12 @@
         }
       },
       "overall": {
-        "points": 594,
+        "points": 619,
         "activeMonths": 2,
         "repos": 3,
         "eligible": true
       },
-      "total": 594,
+      "total": 619,
       "tier": "core"
     },
     {
@@ -278,7 +293,7 @@
       "projects": {
         "total": 540,
         "merged": 13,
-        "pending": 0,
+        "pending": 1,
         "prs": [
           {
             "repo": "BrokenKey",
