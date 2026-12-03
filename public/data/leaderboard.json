@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-01T09:14:44Z",
-  "lastChecked": "2026-12-02T19:40:07.578Z",
+  "lastChecked": "2026-12-03T09:45:41.678Z",
   "thresholds": {
     "october": {
       "total": 35,
@@ -1266,12 +1266,12 @@
       "portfolio": {
         "fork": 5,
         "commits": 5,
-        "live": 0,
+        "live": 10,
         "showcase": 10,
-        "auto": 20,
+        "auto": 30,
         "rubric": 15.2,
-        "total": 35.2,
-        "eligible": false
+        "total": 45.2,
+        "eligible": true
       },
       "projects": {
         "total": 15,
@@ -1303,19 +1303,19 @@
           "eligible": false
         },
         "2026-10": {
-          "points": 35.2,
+          "points": 45.2,
           "prs": 1,
           "mediumPlus": 0,
-          "eligible": false
+          "eligible": true
         }
       },
       "overall": {
-        "points": 50.2,
+        "points": 60.2,
         "activeMonths": 2,
         "repos": 1,
         "eligible": false
       },
-      "total": 50.2,
+      "total": 60.2,
       "tier": "contributor"
     },
     {
