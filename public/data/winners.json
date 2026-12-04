@@ -34,7 +34,38 @@
       "site": "https://anfaalresearch.github.io/portfolio-template/"
     }
   ],
-  "november": [],
+  "november": [
+    {
+      "rank": 1,
+      "award": "1st Place",
+      "name": "sreerang",
+      "user": "cosmiccoder200x-sys",
+      "college": "TKMCE",
+      "department": "Electrical and computer engineering",
+      "year": 2,
+      "points": 570
+    },
+    {
+      "rank": 2,
+      "award": "2nd Place",
+      "name": "MUHAMMED ANFAAL M M",
+      "user": "anfaalresearch",
+      "college": "TKMCE",
+      "department": "CS-AI",
+      "year": 1,
+      "points": 540
+    },
+    {
+      "rank": 3,
+      "award": "3rd Place",
+      "name": "Arya R Nair",
+      "user": "aryarnair16",
+      "college": "TKMCE",
+      "department": "CSE",
+      "year": 2,
+      "points": 405
+    }
+  ],
   "december": [],
   "overall": []
 }

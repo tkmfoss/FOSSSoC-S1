@@ -4,7 +4,7 @@ import { ExternalLink, Trophy, Award } from 'lucide-react';
 
 export default function WinnersPage() {
   const { data, loading } = useWinnersData();
-  const [activeTab, setActiveTab] = useState('october');
+  const [activeTab, setActiveTab] = useState('november');
 
   const tabLabels = {
     october: 'October (Portfolio)',

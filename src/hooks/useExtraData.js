@@ -11,7 +11,7 @@ export function useWinnersData() {
         setLoading(true);
         const baseUrl = import.meta.env.BASE_URL || '/';
         const cleanBase = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
-        const res = await fetch(`${cleanBase}data/winners.json`);
+        const res = await fetch(`${cleanBase}data/winners.json?_t=${Date.now()}`);
         if (!res.ok) {
           throw new Error(`Failed to load winners: HTTP ${res.status}`);
         }
