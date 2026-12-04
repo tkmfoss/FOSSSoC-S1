@@ -245,7 +245,7 @@ export default function LeaderboardPage() {
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
             <span style={{ color: 'var(--theme-primary)', fontWeight: 700 }}>● SYNC SCHEDULE:</span>
-            <span>Leaderboard updates twice daily at <strong>1:30 PM</strong> and <strong>11:30 PM IST</strong>. Newly merged PRs will reflect in the next sync window.</span>
+            <span>For December, the leaderboard updates only on the <strong>7th</strong> and <strong>20th</strong> at <strong>11:30 PM IST</strong> (and before final Jan 3 results). Keep shipping — standings reveal at the next checkpoint!</span>
           </div>
         </div>
 

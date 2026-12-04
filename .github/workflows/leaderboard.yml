@@ -1,7 +1,7 @@
 name: Update leaderboard
 on:
-  # Runs twice a day: 1:30 PM IST (08:00 UTC) and 11:30 PM IST (18:00 UTC)
-  schedule: [{ cron: "0 8,18 * * *" }]
+  # Runs on the 7th and 20th of the month at 11:30 PM IST (18:00 UTC)
+  schedule: [{ cron: "0 18 7,20 * *" }]
   workflow_dispatch:
 permissions:
   contents: write
