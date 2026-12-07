@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T09:14:44Z",
-  "lastChecked": "2026-12-03T09:45:41.678Z",
+  "updated": "2026-12-07T17:12:45Z",
+  "lastChecked": "2026-12-07T18:10:33.434Z",
   "thresholds": {
     "october": {
       "total": 35,
@@ -291,8 +291,8 @@
         "eligible": true
       },
       "projects": {
-        "total": 540,
-        "merged": 13,
+        "total": 555,
+        "merged": 14,
         "pending": 0,
         "prs": [
           {
@@ -489,6 +489,21 @@
             "opened": "2026-11-27",
             "merged": "2026-11-29",
             "month": "2026-11"
+          },
+          {
+            "repo": "vcd-reviewer",
+            "number": 12,
+            "title": "fix(parser): use 1e-12 multiplier for picosecond timescale",
+            "url": "https://github.com/tkmfoss/vcd-reviewer/pull/12",
+            "level": "easy",
+            "base": 10,
+            "firstWeek": 5,
+            "quality": 0,
+            "capped": false,
+            "points": 15,
+            "opened": "2026-12-06",
+            "merged": "2026-12-07",
+            "month": "2026-12"
           }
         ]
       },
@@ -499,6 +514,12 @@
           "mediumPlus": 12,
           "eligible": true
         },
+        "2026-12": {
+          "points": 15,
+          "prs": 1,
+          "mediumPlus": 0,
+          "eligible": false
+        },
         "2026-10": {
           "points": 48.5,
           "prs": 1,
@@ -507,12 +528,12 @@
         }
       },
       "overall": {
-        "points": 588.5,
-        "activeMonths": 2,
-        "repos": 3,
+        "points": 603.5,
+        "activeMonths": 3,
+        "repos": 4,
         "eligible": true
       },
-      "total": 588.5,
+      "total": 603.5,
       "tier": "core"
     },
     {
@@ -985,8 +1006,8 @@
         "eligible": true
       },
       "projects": {
-        "total": 45,
-        "merged": 2,
+        "total": 60,
+        "merged": 3,
         "pending": 0,
         "prs": [
           {
@@ -1018,6 +1039,21 @@
             "opened": "2026-11-05",
             "merged": "2026-11-05",
             "month": "2026-11"
+          },
+          {
+            "repo": "vcd-reviewer",
+            "number": 10,
+            "title": "Fix parsing of real-valued VCD signals",
+            "url": "https://github.com/tkmfoss/vcd-reviewer/pull/10",
+            "level": "easy",
+            "base": 10,
+            "firstWeek": 5,
+            "quality": 0,
+            "capped": false,
+            "points": 15,
+            "opened": "2026-12-06",
+            "merged": "2026-12-07",
+            "month": "2026-12"
           }
         ]
       },
@@ -1028,6 +1064,12 @@
           "mediumPlus": 1,
           "eligible": false
         },
+        "2026-12": {
+          "points": 15,
+          "prs": 1,
+          "mediumPlus": 0,
+          "eligible": false
+        },
         "2026-10": {
           "points": 48.4,
           "prs": 1,
@@ -1036,12 +1078,109 @@
         }
       },
       "overall": {
-        "points": 93.4,
-        "activeMonths": 2,
-        "repos": 2,
+        "points": 108.4,
+        "activeMonths": 3,
+        "repos": 3,
         "eligible": false
       },
-      "total": 93.4,
+      "total": 108.4,
+      "tier": "contributor"
+    },
+    {
+      "user": "NithyaVinay",
+      "name": "Nithya Vinay",
+      "college": "TKMCE",
+      "department": "CSE",
+      "year": 1,
+      "portfolio": {
+        "fork": 5,
+        "commits": 5,
+        "live": 10,
+        "showcase": 10,
+        "auto": 30,
+        "rubric": 17.1,
+        "total": 47.1,
+        "eligible": true
+      },
+      "projects": {
+        "total": 50,
+        "merged": 3,
+        "pending": 0,
+        "prs": [
+          {
+            "repo": "BrokenKey",
+            "number": 26,
+            "title": "Fixed error counter when replacing typed text with ctrl+a.",
+            "url": "https://github.com/tkmfoss/BrokenKey/pull/26",
+            "level": "easy",
+            "base": 10,
+            "firstWeek": 5,
+            "quality": 0,
+            "capped": false,
+            "points": 15,
+            "opened": "2026-11-03",
+            "merged": "2026-11-03",
+            "month": "2026-11"
+          },
+          {
+            "repo": "pingpanda",
+            "number": 39,
+            "title": "Add quiet and no-colour CLI options",
+            "url": "https://github.com/tkmfoss/pingpanda/pull/39",
+            "level": "easy",
+            "base": 10,
+            "firstWeek": 5,
+            "quality": 0,
+            "capped": false,
+            "points": 15,
+            "opened": "2026-11-07",
+            "merged": "2026-11-11",
+            "month": "2026-11"
+          },
+          {
+            "repo": "krampus",
+            "number": 6,
+            "title": "fix(input): prevent fullscreen and mute buttons from retaining focus",
+            "url": "https://github.com/tkmfoss/krampus/pull/6",
+            "level": "easy",
+            "base": 10,
+            "firstWeek": 5,
+            "quality": 5,
+            "capped": false,
+            "points": 20,
+            "opened": "2026-12-03",
+            "merged": "2026-12-06",
+            "month": "2026-12"
+          }
+        ]
+      },
+      "months": {
+        "2026-11": {
+          "points": 30,
+          "prs": 2,
+          "mediumPlus": 0,
+          "eligible": false
+        },
+        "2026-12": {
+          "points": 20,
+          "prs": 1,
+          "mediumPlus": 0,
+          "eligible": false
+        },
+        "2026-10": {
+          "points": 47.1,
+          "prs": 1,
+          "mediumPlus": 0,
+          "eligible": true
+        }
+      },
+      "overall": {
+        "points": 97.1,
+        "activeMonths": 3,
+        "repos": 3,
+        "eligible": false
+      },
+      "total": 97.1,
       "tier": "contributor"
     },
     {
@@ -1121,82 +1260,6 @@
       "tier": "contributor"
     },
     {
-      "user": "NithyaVinay",
-      "name": "Nithya Vinay",
-      "college": "TKMCE",
-      "department": "CSE",
-      "year": 1,
-      "portfolio": {
-        "fork": 5,
-        "commits": 5,
-        "live": 10,
-        "showcase": 10,
-        "auto": 30,
-        "rubric": 17.1,
-        "total": 47.1,
-        "eligible": true
-      },
-      "projects": {
-        "total": 30,
-        "merged": 2,
-        "pending": 0,
-        "prs": [
-          {
-            "repo": "BrokenKey",
-            "number": 26,
-            "title": "Fixed error counter when replacing typed text with ctrl+a.",
-            "url": "https://github.com/tkmfoss/BrokenKey/pull/26",
-            "level": "easy",
-            "base": 10,
-            "firstWeek": 5,
-            "quality": 0,
-            "capped": false,
-            "points": 15,
-            "opened": "2026-11-03",
-            "merged": "2026-11-03",
-            "month": "2026-11"
-          },
-          {
-            "repo": "pingpanda",
-            "number": 39,
-            "title": "Add quiet and no-colour CLI options",
-            "url": "https://github.com/tkmfoss/pingpanda/pull/39",
-            "level": "easy",
-            "base": 10,
-            "firstWeek": 5,
-            "quality": 0,
-            "capped": false,
-            "points": 15,
-            "opened": "2026-11-07",
-            "merged": "2026-11-11",
-            "month": "2026-11"
-          }
-        ]
-      },
-      "months": {
-        "2026-11": {
-          "points": 30,
-          "prs": 2,
-          "mediumPlus": 0,
-          "eligible": false
-        },
-        "2026-10": {
-          "points": 47.1,
-          "prs": 1,
-          "mediumPlus": 0,
-          "eligible": true
-        }
-      },
-      "overall": {
-        "points": 77.1,
-        "activeMonths": 2,
-        "repos": 2,
-        "eligible": false
-      },
-      "total": 77.1,
-      "tier": "contributor"
-    },
-    {
       "user": "ayisha-ziana",
       "name": "Ayisha Ziana Subair",
       "college": "TKMCE",
@@ -1255,6 +1318,67 @@
         "eligible": false
       },
       "total": 61.7,
+      "tier": "contributor"
+    },
+    {
+      "user": "Fathima-nazarin",
+      "name": "Fathima Nazarin",
+      "college": "TKMCE",
+      "department": "Electronics and Communication",
+      "year": 2,
+      "portfolio": {
+        "fork": 5,
+        "commits": 5,
+        "live": 10,
+        "showcase": 10,
+        "auto": 30,
+        "rubric": 15.9,
+        "total": 45.9,
+        "eligible": true
+      },
+      "projects": {
+        "total": 15,
+        "merged": 1,
+        "pending": 0,
+        "prs": [
+          {
+            "repo": "Resolve",
+            "number": 8,
+            "title": "fix(ui): poor navigation link visibility in dark mode  ",
+            "url": "https://github.com/tkmfoss/Resolve/pull/8",
+            "level": "easy",
+            "base": 10,
+            "firstWeek": 5,
+            "quality": 0,
+            "capped": false,
+            "points": 15,
+            "opened": "2026-12-05",
+            "merged": "2026-12-05",
+            "month": "2026-12"
+          }
+        ]
+      },
+      "months": {
+        "2026-12": {
+          "points": 15,
+          "prs": 1,
+          "mediumPlus": 0,
+          "eligible": false
+        },
+        "2026-10": {
+          "points": 45.9,
+          "prs": 1,
+          "mediumPlus": 0,
+          "eligible": true
+        }
+      },
+      "overall": {
+        "points": 60.9,
+        "activeMonths": 2,
+        "repos": 1,
+        "eligible": false
+      },
+      "total": 60.9,
       "tier": "contributor"
     },
     {
@@ -1709,45 +1833,6 @@
       "tier": "participant"
     },
     {
-      "user": "Fathima-nazarin",
-      "name": "Fathima Nazarin",
-      "college": "TKMCE",
-      "department": "Electronics and Communication",
-      "year": 2,
-      "portfolio": {
-        "fork": 5,
-        "commits": 5,
-        "live": 10,
-        "showcase": 10,
-        "auto": 30,
-        "rubric": 15.9,
-        "total": 45.9,
-        "eligible": true
-      },
-      "projects": {
-        "total": 0,
-        "merged": 0,
-        "pending": 0,
-        "prs": []
-      },
-      "months": {
-        "2026-10": {
-          "points": 45.9,
-          "prs": 1,
-          "mediumPlus": 0,
-          "eligible": true
-        }
-      },
-      "overall": {
-        "points": 45.9,
-        "activeMonths": 1,
-        "repos": 0,
-        "eligible": false
-      },
-      "total": 45.9,
-      "tier": "participant"
-    },
-    {
       "user": "Hari-c137",
       "name": "Hariprasad Aji",
       "college": "Model Engineering College",
@@ -2099,6 +2184,164 @@
       "tier": "none"
     },
     {
+      "user": "sneha20-sajit",
+      "name": "sneha20-sajit",
+      "college": "",
+      "department": "",
+      "year": null,
+      "portfolio": {
+        "fork": 0,
+        "commits": 0,
+        "live": 0,
+        "showcase": 0,
+        "auto": 0,
+        "rubric": null,
+        "total": 0,
+        "eligible": false
+      },
+      "projects": {
+        "total": 35,
+        "merged": 2,
+        "pending": 0,
+        "prs": [
+          {
+            "repo": "Cyber-Security-Simulator",
+            "number": 54,
+            "title": "fix stale results when switching website examples",
+            "url": "https://github.com/tkmfoss/Cyber-Security-Simulator/pull/54",
+            "level": "easy",
+            "base": 10,
+            "firstWeek": 5,
+            "quality": 0,
+            "capped": false,
+            "points": 15,
+            "opened": "2026-11-05",
+            "merged": "2026-11-06",
+            "month": "2026-11"
+          },
+          {
+            "repo": "krampus",
+            "number": 7,
+            "title": "Fix Escape key menu functionality on title screen",
+            "url": "https://github.com/tkmfoss/krampus/pull/7",
+            "level": "easy",
+            "base": 10,
+            "firstWeek": 5,
+            "quality": 5,
+            "capped": false,
+            "points": 20,
+            "opened": "2026-12-03",
+            "merged": "2026-12-06",
+            "month": "2026-12"
+          }
+        ]
+      },
+      "months": {
+        "2026-11": {
+          "points": 15,
+          "prs": 1,
+          "mediumPlus": 0,
+          "eligible": false
+        },
+        "2026-12": {
+          "points": 20,
+          "prs": 1,
+          "mediumPlus": 0,
+          "eligible": false
+        },
+        "2026-10": {
+          "points": 0,
+          "prs": 0,
+          "mediumPlus": 0,
+          "eligible": false
+        }
+      },
+      "overall": {
+        "points": 35,
+        "activeMonths": 2,
+        "repos": 2,
+        "eligible": false
+      },
+      "total": 35,
+      "tier": "participant"
+    },
+    {
+      "user": "Vaishnavi-S-Kumar",
+      "name": "Vaishnavi-S-Kumar",
+      "college": "",
+      "department": "",
+      "year": null,
+      "portfolio": {
+        "fork": 0,
+        "commits": 0,
+        "live": 0,
+        "showcase": 0,
+        "auto": 0,
+        "rubric": null,
+        "total": 0,
+        "eligible": false
+      },
+      "projects": {
+        "total": 25,
+        "merged": 2,
+        "pending": 0,
+        "prs": [
+          {
+            "repo": "vcd-reviewer",
+            "number": 7,
+            "title": "Fix long hierarchical signal names in report output",
+            "url": "https://github.com/tkmfoss/vcd-reviewer/pull/7",
+            "level": "easy",
+            "base": 10,
+            "firstWeek": 5,
+            "quality": 0,
+            "capped": false,
+            "points": 15,
+            "opened": "2026-12-04",
+            "merged": "2026-12-05",
+            "month": "2026-12"
+          },
+          {
+            "repo": "vcd-reviewer",
+            "number": 9,
+            "title": "Fix rising edge detection for initial signal value",
+            "url": "https://github.com/tkmfoss/vcd-reviewer/pull/9",
+            "level": "easy",
+            "base": 10,
+            "firstWeek": 0,
+            "quality": 0,
+            "capped": false,
+            "points": 10,
+            "opened": "2026-12-06",
+            "merged": "2026-12-07",
+            "month": "2026-12"
+          }
+        ]
+      },
+      "months": {
+        "2026-12": {
+          "points": 25,
+          "prs": 2,
+          "mediumPlus": 0,
+          "eligible": false
+        },
+        "2026-10": {
+          "points": 0,
+          "prs": 0,
+          "mediumPlus": 0,
+          "eligible": false
+        }
+      },
+      "overall": {
+        "points": 25,
+        "activeMonths": 1,
+        "repos": 1,
+        "eligible": false
+      },
+      "total": 25,
+      "tier": "participant"
+    },
+    {
       "user": "nivedhika2007",
       "name": "Nivedhika Thottiyil",
       "college": "TKMCE",
@@ -2136,67 +2379,6 @@
       },
       "total": 20,
       "tier": "none"
-    },
-    {
-      "user": "sneha20-sajit",
-      "name": "sneha20-sajit",
-      "college": "",
-      "department": "",
-      "year": null,
-      "portfolio": {
-        "fork": 0,
-        "commits": 0,
-        "live": 0,
-        "showcase": 0,
-        "auto": 0,
-        "rubric": null,
-        "total": 0,
-        "eligible": false
-      },
-      "projects": {
-        "total": 15,
-        "merged": 1,
-        "pending": 0,
-        "prs": [
-          {
-            "repo": "Cyber-Security-Simulator",
-            "number": 54,
-            "title": "fix stale results when switching website examples",
-            "url": "https://github.com/tkmfoss/Cyber-Security-Simulator/pull/54",
-            "level": "easy",
-            "base": 10,
-            "firstWeek": 5,
-            "quality": 0,
-            "capped": false,
-            "points": 15,
-            "opened": "2026-11-05",
-            "merged": "2026-11-06",
-            "month": "2026-11"
-          }
-        ]
-      },
-      "months": {
-        "2026-11": {
-          "points": 15,
-          "prs": 1,
-          "mediumPlus": 0,
-          "eligible": false
-        },
-        "2026-10": {
-          "points": 0,
-          "prs": 0,
-          "mediumPlus": 0,
-          "eligible": false
-        }
-      },
-      "overall": {
-        "points": 15,
-        "activeMonths": 1,
-        "repos": 1,
-        "eligible": false
-      },
-      "total": 15,
-      "tier": "participant"
     },
     {
       "user": "AdiTh-BK",
